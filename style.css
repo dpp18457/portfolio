@@ -1,0 +1,99 @@
+/* General Body Styles [cite: 29] */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+    background-color: #f4f4f4;
+    transition: background-color 0.3s, color 0.3s; /* Smooth Dark Mode Transition */
+}
+
+/* Header Styles */
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 40px 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* Makes the image round */
+    border: 4px solid white;
+}
+
+.title {
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+/* Section Styling [cite: 31, 32] */
+section {
+    padding: 30px 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* Skills List */
+.skills-list {
+    list-style-type: none; /* Removes bullet points */
+    padding: 0;
+}
+
+.skills-list li {
+    background: #e9ecef;
+    margin: 5px;
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Project Card [cite: 56] */
+.project-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.project-card img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+/* Buttons */
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #218838; /* Hover effect [cite: 54] */
+}
+
+/* Dark Mode Styles (Bonus Task) [cite: 50] */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode section {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+body.dark-mode .skills-list li {
+    background-color: #333;
+    color: white;
+}
